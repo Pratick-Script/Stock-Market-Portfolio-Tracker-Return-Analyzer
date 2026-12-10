@@ -1,4 +1,9 @@
 # Stock Market Portfolio Tracker & Return Analyzer
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-365-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA-Macro_Enabled-107C41?style=flat&logo=visualbasic&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-ETL-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-Chatbot-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/NSE_Stocks-Portfolio_Tracker-0078D4?style=flat)
 
 An interactive **Advanced Excel** project that transforms cleaned historical NSE stock market data into a dynamic portfolio valuation ledger, analytical calculation engine, and executive presentation dashboard.
 
