@@ -156,4 +156,4 @@ Automatically records every question and Gemini answer with timestamp (`Time`, `
 
 - **Software:** Microsoft Excel 2016 / 2019 / 2021 or Microsoft 365 (for full Slicer, PivotChart, and Power Query support)
 - **Data Cleaning:** Pre-cleaned in Power Query (blank rows and duplicate records removed)
-##
+###
